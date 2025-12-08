@@ -15,7 +15,13 @@ As of 2025, we provide the largest OTC catalog in the world.
 - **🔑 Create an API key:** [https://splitnow.io/auth/register](https://splitnow.io/auth/register)
 - **📖 API documentation:** [https://splitnow.io/api/docs](https://splitnow.io/api/docs)
 
-### API Integration Templates
+### SDKs (Recommended)
+
+- **🟦 TypeScript SDK**: [https://github.com/splitnow/typescript-sdk](https://github.com/splitnow/typescript-sdk)
+- **🐍 Python SDK**: [https://github.com/splitnow/python-sdk](https://github.com/splitnow/python-sdk) **(SOON)**
+- **🦀 Rust SDK**: [https://github.com/splitnow/rust-sdk](https://github.com/splitnow/rust-sdk) **(SOON)**
+
+### Vanilla API Integration Templates
 
 - **🟦 TypeScript Quickstart**: [https://github.com/splitnow/api-quickstart-ts](https://github.com/splitnow/api-quickstart-ts)
 - **🟨 JavaScript Quickstart**: [https://github.com/splitnow/api-quickstart-js](https://github.com/splitnow/api-quickstart-js)
