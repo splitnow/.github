@@ -19,7 +19,7 @@ As of 2025, we provide the largest OTC catalog in the world.
 
 - **🟦 TypeScript SDK**: [https://github.com/splitnow/typescript-sdk](https://github.com/splitnow/typescript-sdk)
 - **🐍 Python SDK**: [https://github.com/splitnow/python-sdk](https://github.com/splitnow/python-sdk)
-- **🦀 Rust SDK**: [https://github.com/splitnow/rust-sdk](https://github.com/splitnow/rust-sdk) **(SOON)**
+- **🦀 Rust SDK**: [https://github.com/splitnow/rust-sdk](https://github.com/splitnow/rust-sdk)
 
 ### Vanilla API Integration Templates
 
